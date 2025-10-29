@@ -1,0 +1,39 @@
+.hight{
+    height: 125px;
+
+}
+li:hover  {
+    background-color: #114bec;
+
+    color: white;
+}
+li:hover a {
+    color: white;
+}
+nav{
+    background-color: #3160fa;
+    height: 40px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+.blur-bg{
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(8px);           
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 10px;
+    padding: 1rem;
+}
+.news {
+    background-color: rgb(1, 81, 160);
+    color: white;
+    padding: 10px;
+}
+.hight-for-news{
+    height: 950px;
+
+}
+.banner-center img{
+    width: 100%;
+}
